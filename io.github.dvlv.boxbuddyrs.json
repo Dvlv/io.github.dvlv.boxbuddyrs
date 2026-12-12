@@ -47,8 +47,8 @@
         "sources": [{
             "type": "git",
             "url": "https://github.com/Dvlv/BoxBuddyRS",
-            "tag": "2.6.2",
-            "commit": "b5fa9a70e5e4e74316ca59ef4a8f07bc605e4e57"
+            "tag": "2.6.3",
+            "commit": "9968d8af078674a91ac01c3bf653f800d4eccbf7"
         },
         "generated-sources.json"
       ]
